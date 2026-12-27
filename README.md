@@ -1,12 +1,12 @@
  <div align="center">
 
-<img src="https://cdn.discordapp.com/attachments/1584069392734621718/1585058762706915368/yunaprofil.png" width="180" alt="YUNA Logo" />
+<img src="https://cdn.discordapp.com/attachments/1584069392734621718/1586827104769540186/yunaprofil.png?ex=6b32b767&is=6b3165e7&hm=63acad044fcde90b103290c55830a1fa125722e326855fd8b4c17729a3eea455" width="180" alt="LUCANTEW Logo" />
 
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=520&lines=LUCANTEW" alt="LUCANTEW" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=400&size=14&duration=3000&pause=900&color=C4A5E8&center=true&vCenter=true&width=650&lines=REVERSE+ENGINEERING;FULL+STACK+DEVELOPER;SOFTWARE+DEVELOPMENT;SECURITY+RESEARCH;ANTI-CHEAT+ENGINEERING" alt="Introduction" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=400&size=14&duration=3000&pause=900&color=C4A5E8&center=true&vCenter=true&width=650&lines=REVERSE+ENGINEERING;FULL+STACK+DEVELOPER;SOFTWARE+DEVELOPMENT;SECURITY+RESEARCH;ANTI-CHEAT+ENGINEERING" alt="Typing introduction" />
 
 <br/>
 
@@ -20,12 +20,13 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=300&lines=01+%2F+PROFILE" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=300&lines=01+%2F+PROFILE" alt="Profile" />
 
 </div>
 
 ```yaml
-name: LUCANTEW
+name: LUCANTEW1337
+
 role:
   - Reverse Engineering
   - Full Stack Developer
@@ -47,9 +48,9 @@ focus: Building, analyzing and understanding software.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=300&lines=02+%2F+TECHNOLOGY" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=300&lines=02+%2F+TECHNOLOGY" alt="Technology" />
 
-<br/>
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,ts,nodejs,html,css&theme=dark" />
 
@@ -63,7 +64,7 @@ focus: Building, analyzing and understanding software.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=400&lines=03+%2F+TECHNICAL+INTERESTS" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=400&lines=03+%2F+TECHNICAL+INTERESTS" alt="Technical Interests" />
 
 </div>
 
@@ -80,13 +81,13 @@ focus: Building, analyzing and understanding software.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=350&lines=04+%2F+PROJECTS" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=350&lines=04+%2F+PROJECTS" alt="Projects" />
 
 <br/>
 
-### YUNA BYPASS
+## YUNA BYPASS
 
-<img src="https://cdn.discordapp.com/attachments/1584069392734621718/1585058762706915368/yunaprofil.png" width="220" alt="YUNA BYPASS Logo" />
+<img src="https://cdn.discordapp.com/attachments/1584069392734621718/1586827104769540186/yunaprofil.png?ex=6b32b767&is=6b3165e7&hm=63acad044fcde90b103290c55830a1fa125722e326855fd8b4c17729a3eea455" width="220" alt="YUNA BYPASS Logo" />
 
 <br/>
 
@@ -106,7 +107,7 @@ A private FiveM cheat project focused on bypass technology, reverse engineering 
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=350&lines=05+%2F+CURRENT+FOCUS" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=350&lines=05+%2F+CURRENT+FOCUS" alt="Current Focus" />
 
 </div>
 
@@ -123,17 +124,17 @@ A private FiveM cheat project focused on bypass technology, reverse engineering 
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=350&lines=06+%2F+CONTACT" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=A855F7&center=true&vCenter=true&width=300&lines=06+%2F+CONTACT" alt="Contact" />
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-LUCANTEW-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucantew1337)
 
-<br/>
+<br/><br/>
 
 <sub>Building. Analyzing. Understanding.</sub>
 
-<br/>
+<br/><br/>
 
 <sub>© 2026 LUCANTEW</sub>
 
