@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://cdn.discordapp.com/attachments/1584069392734621718/1586827104769540186/yunaprofil.png?ex=6b32b767&is=6b3165e7&hm=63acad044fcde90b103290c55830a1fa125722e326855fd8b4c17729a3eea455" width="180" alt="LUCANTEW Logo" />
+<img src="[https://cdn.discordapp.com/attachments/1584069392734621718/1586827104769540186/yunaprofil.png?ex=6b32b767&is=6b3165e7&hm=63acad044fcde90b103290c55830a1fa125722e326855fd8b4c17729a3eea455](https://avatars.githubusercontent.com/u/287257065?v=4)" width="180" alt="LUCANTEW Logo" />
 
 <br/>
 
